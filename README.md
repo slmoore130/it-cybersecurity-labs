@@ -31,6 +31,16 @@ This portfolio will include hands-on work in:
 
 Projects and documentation will be added as I progress through my studies and independent labs.
 
+### Completed Projects
+
+#### [AWS EC2 WordPress Deployment](./aws-ec2-wordpress-deployment)
+
+Deployed and configured a functional WordPress website on Amazon EC2 using AWS CloudFormation. Demonstrated cloud infrastructure provisioning, Infrastructure as Code (IaC), Linux web hosting, application deployment, and troubleshooting.
+
+**Technologies:** AWS, EC2, CloudFormation, Amazon Linux 2023, Apache, MariaDB, PHP, and YAML.
+
+**Completed:** December 6, 2026.
+
 ## Current Focus
 
 I am currently strengthening my IT foundation while developing skills in:
