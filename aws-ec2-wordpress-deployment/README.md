@@ -80,6 +80,28 @@ Successfully deployed, configured, and accessed a functional WordPress website h
 
 Verified application functionality through the WordPress administrative dashboard and the live website.
 
+
+## Project Screenshots
+
+### 1. WordPress Administration Dashboard
+
+Successful installation and access to the WordPress administration dashboard.
+
+![WordPress Dashboard](screenshots/wordpress-dashboard.png)
+
+### 2. Live WordPress Website
+
+Verification of successful web application deployment.
+
+![Live WordPress Website](screenshots/wordpress-live-website.png)
+
+### 3. AWS EC2 Public DNS Verification
+
+Verification of website accessibility using the Amazon EC2 public DNS endpoint.
+
+![AWS EC2 URL](screenshots/wordpress-ec2-url.png)
+
+
 ## Skills Demonstrated
 
 - Cloud infrastructure provisioning
